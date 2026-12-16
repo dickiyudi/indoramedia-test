@@ -101,7 +101,7 @@
   </div>
 
   <div class="aksi">
-    <p class="countdown" id="countdown">Putar video untuk mulai…</p>
+    <p class="countdown" id="countdown">Mengalihkan ke Shopee dalam 10 detik…</p>
     <button class="btn-beli" id="btnBeli" type="button">Beli Sekarang di Shopee</button>
     <button class="btn-batal" id="btnBatal" type="button">Batalkan pengalihan</button>
     <p class="catatan">Halaman ini berisi link affiliate. Harga &amp; stok mengikuti listing Shopee saat kamu membuka link-nya.</p>
@@ -157,6 +157,10 @@
   // Timer mulai saat video BENAR-BENAR diputar pertama kali,
   // bukan saat halaman dibuka (autoplay bisa diblokir browser).
   vid.addEventListener('play', mulaiTimer, { once: true });
+  // Timer jalan sejak halaman dibuka, walau autoplay diblokir browser FB.
+  mulaiTimer();
+  var p = vid.play(); if (p && p.catch) p.catch(function(){});
+  vid.addEventListener('click', function(){ if (vid.paused) vid.play(); });
 
   btnBatal.addEventListener('click', function () {
     dibatalkan = true;
