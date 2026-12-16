@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--
+  ============================================================
+  PROTOTIPE LANDING PAGE AFFILIATE VIDEO — 1.indoramedia.web.id
+  ============================================================
+  DATA CONTOH: nama produk + harga di bawah ini diambil dari
+  screenshot Facebook mas isa (17 Des 2026). Ini BUKAN data final.
+  WAJIB diganti dengan data produk ASLI (nama, harga, video,
+  thumbnail) dan link affiliate Shopee asli sebelum dipublish.
+  Jangan publish dengan harga/rating yang tidak sesuai listing asli.
+  ============================================================
+-->
+<title>Kaos Pria Wanita T-shirt Motif Angka 23 Oversize — Rp46.000</title>
+<meta name="description" content="Kaos oversize motif angka 23, gaya sporty. Contoh harga Rp46.000. Tonton videonya, lalu beli di Shopee.">
+
+<!-- Open Graph: ini yang bikin preview di Facebook jadi video -->
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="IndoRa Media">
+<meta property="og:title" content="Kaos Pria Wanita T-shirt Motif Angka 23 Oversize">
+<meta property="og:description" content="Kaos oversize motif angka 23 gaya sporty — contoh harga Rp46.000. Klik untuk tonton dan beli di Shopee.">
+<meta property="og:url" content="https://dickiyudi.github.io/indoramedia-test/">
+<meta property="og:image" content="https://dickiyudi.github.io/indoramedia-test/thumb.jpg">
+<meta property="og:image:width" content="720">
+<meta property="og:image:height" content="1280">
+<meta property="og:video" content="https://dickiyudi.github.io/indoramedia-test/video.mp4">
+<meta property="og:video:secure_url" content="https://dickiyudi.github.io/indoramedia-test/video.mp4">
+<meta property="og:video:type" content="video/mp4">
+<!-- Sesuaikan width/height ini dengan resolusi video asli bila diganti.
+     Video contoh sekarang 720x1280 (vertikal 9:16). -->
+<meta property="og:video:width" content="720">
+<meta property="og:video:height" content="1280">
+
+<!-- Twitter/X card (player) -->
+<meta name="twitter:card" content="player">
+<meta name="twitter:title" content="Kaos Pria Wanita T-shirt Motif Angka 23 Oversize">
+<meta name="twitter:description" content="Kaos oversize motif angka 23 gaya sporty — contoh harga Rp46.000.">
+<meta name="twitter:image" content="https://dickiyudi.github.io/indoramedia-test/thumb.jpg">
+<meta name="twitter:player" content="https://dickiyudi.github.io/indoramedia-test/">
+<meta name="twitter:player:width" content="720">
+<meta name="twitter:player:height" content="1280">
+<meta name="twitter:player:stream" content="https://dickiyudi.github.io/indoramedia-test/video.mp4">
+<meta name="twitter:player:stream:content_type" content="video/mp4">
+
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: #111; color: #fff;
+    display: flex; justify-content: center;
+  }
+  .wrap { width: 100%; max-width: 480px; min-height: 100dvh; background: #1a1a1a; display: flex; flex-direction: column; }
+  .video-box { position: relative; background: #000; }
+  video { width: 100%; aspect-ratio: 9/16; max-height: 72dvh; object-fit: cover; display: block; }
+  .badge-contoh {
+    position: absolute; top: 12px; left: 12px;
+    background: rgba(0,0,0,.65); color: #ffd54d;
+    font-size: 12px; font-weight: 700; letter-spacing: .08em;
+    padding: 4px 10px; border-radius: 999px;
+  }
+  .info { padding: 16px 18px 8px; }
+  h1 { font-size: 20px; line-height: 1.35; font-weight: 700; }
+  .harga { margin-top: 8px; font-size: 26px; font-weight: 800; color: #ff6b35; }
+  .harga small { font-size: 13px; font-weight: 500; color: #aaa; }
+  .desc { margin-top: 8px; font-size: 14px; line-height: 1.55; color: #ccc; }
+  .aksi { padding: 14px 18px 20px; margin-top: auto; }
+  .countdown {
+    text-align: center; font-size: 15px; color: #ffd54d;
+    min-height: 22px; margin-bottom: 12px; font-weight: 600;
+  }
+  .btn-beli {
+    display: block; width: 100%; text-align: center;
+    background: #ee4d2d; color: #fff; text-decoration: none;
+    font-size: 17px; font-weight: 800;
+    padding: 15px; border-radius: 12px; border: 0; cursor: pointer;
+  }
+  .btn-beli:active { background: #d63f21; }
+  .btn-batal {
+    display: block; width: 100%; text-align: center;
+    background: transparent; color: #bbb;
+    font-size: 14px; padding: 12px; margin-top: 6px;
+    border: 0; cursor: pointer; text-decoration: underline;
+  }
+  .catatan { text-align: center; font-size: 12px; color: #888; margin-top: 10px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="video-box">
+    <video id="vid" src="video.mp4" poster="thumb.jpg" autoplay muted loop playsinline></video>
+    <span class="badge-contoh">CONTOH</span>
+  </div>
+
+  <div class="info">
+    <h1>Kaos Pria Wanita T-shirt Motif Angka 23 Oversize</h1>
+    <div class="harga">Rp46.000 <small>(harga contoh)</small></div>
+    <p class="desc">Kaos oversize motif angka 23 gaya sporty, katun adem, cocok buat harian. Tonton dulu videonya, kalau cocok langsung gas ke Shopee ya.</p>
+  </div>
+
+  <div class="aksi">
+    <p class="countdown" id="countdown">Putar video untuk mulai…</p>
+    <button class="btn-beli" id="btnBeli" type="button">Beli Sekarang di Shopee</button>
+    <button class="btn-batal" id="btnBatal" type="button">Batalkan pengalihan</button>
+    <p class="catatan">Halaman ini berisi link affiliate. Harga &amp; stok mengikuti listing Shopee saat kamu membuka link-nya.</p>
+  </div>
+</div>
+
+<script>
+  // ==========================================================
+  //  GANTI LINK DI BAWAH INI DENGAN LINK AFFILIATE SHOPEE ASLI
+  //  Selama masih placeholder, halaman TIDAK redirect ke mana pun
+  //  (aman buat tes). Jangan publish sebelum diganti link asli.
+  // ==========================================================
+  const SHOPEE_URL = "GANTI_LINK_AFFILIATE_SHOPEE";
+  const DETIK_REDIRECT = 10;
+
+  const vid = document.getElementById('vid');
+  const countdownEl = document.getElementById('countdown');
+  const btnBeli = document.getElementById('btnBeli');
+  const btnBatal = document.getElementById('btnBatal');
+
+  const linkSiap = SHOPEE_URL.startsWith('http');
+  let sisa = DETIK_REDIRECT;
+  let timer = null;
+  let dibatalkan = false;
+  let sudahMulai = false;
+
+  function tampilCountdown() {
+    countdownEl.textContent = 'Mengalihkan ke Shopee dalam ' + sisa + ' detik…';
+  }
+
+  function selesai() {
+    clearInterval(timer);
+    timer = null;
+    if (!linkSiap) {
+      countdownEl.textContent = 'Link Shopee belum diatur (mode tes) — tidak ada pengalihan.';
+      return;
+    }
+    countdownEl.textContent = 'Mengalihkan ke Shopee…';
+    window.location.href = SHOPEE_URL;
+  }
+
+  function mulaiTimer() {
+    if (sudahMulai || dibatalkan) return;
+    sudahMulai = true;
+    tampilCountdown();
+    timer = setInterval(function () {
+      sisa -= 1;
+      if (sisa <= 0) { selesai(); }
+      else { tampilCountdown(); }
+    }, 1000);
+  }
+
+  // Timer mulai saat video BENAR-BENAR diputar pertama kali,
+  // bukan saat halaman dibuka (autoplay bisa diblokir browser).
+  vid.addEventListener('play', mulaiTimer, { once: true });
+
+  btnBatal.addEventListener('click', function () {
+    dibatalkan = true;
+    if (timer) { clearInterval(timer); timer = null; }
+    countdownEl.textContent = 'Pengalihan dibatalkan. Santai, tonton dulu aja.';
+    btnBatal.style.display = 'none';
+  });
+
+  btnBeli.addEventListener('click', function () {
+    if (!linkSiap) {
+      countdownEl.textContent = 'Link Shopee belum diatur (mode tes).';
+      return;
+    }
+    window.location.href = SHOPEE_URL;
+  });
+</script>
+</body>
+</html>
